@@ -123,14 +123,15 @@ async function run(width, height) {
   const stage = async (name) => {
     await el("main." + name).waitFor();
     const result = await page.evaluate(
-      (show) => [
+      (details) => [
         document.body.scrollWidth,
-        document.documentElement.outerHTML.includes(show),
+        ...details.map((detail) => document.documentElement.outerHTML.includes(detail)),
       ],
-      final.show,
+      [final.show, gift.date, gift.venue].filter(Boolean),
     );
-    assert.deepEqual(result, [width, name === "gift"], name + " " + width);
-    if (process.env.SHOTS && [390, 320, 1280].includes(width)) {
+    assert.equal(result[0], width, name + " " + width);
+    assert.ok(result.slice(1).every((present) => present === (name === "gift")), name);
+    if (process.env.SHOTS && [360, 390, 430, 320, 1280].includes(width)) {
       await page.evaluate(async () => {
         await document.fonts.ready;
         await Promise.all([...document.images].map((i) => i.decode()));
@@ -334,6 +335,15 @@ async function run(width, height) {
       );
     }
     for (const [i, box] of boxes.entries()) {
+      const ratio = (box.bottom - box.top + 1) / room.height;
+      const foreground = data.guards.profiles[i].id === active;
+      assert.ok(
+        foreground
+          ? ratio >= 0.58 && ratio <= 0.65
+          : ratio >= 0.4 && ratio <= 0.45,
+        JSON.stringify({ name, width, i, ratio }),
+      );
+
       assert.ok(
         box.bottom <= room.y + room.height &&
           box.bottom > room.y + room.height * 0.82 &&
@@ -393,6 +403,7 @@ async function run(width, height) {
     }
     await el(".negotiation .primary").dblclick();
     await el(".bribe-seal").waitFor();
+    assert.equal(await el(".bribe-seal").getAttribute("aria-label"), data.guards.accepted);
     if (i < 4) assert.ok(await el(".negotiation .primary").isDisabled());
   }
   await stage("captainLock");
@@ -421,7 +432,7 @@ async function run(width, height) {
   await reload("captainLock");
   await text(ui.back);
   assert.equal(await el(".pad").count(), 0);
-  await text(data.guards.accepted);
+  await text(data.guards.confirmBribe);
   await page.keyboard.type("5579");
   await next();
   await next();
@@ -470,6 +481,7 @@ async function run(width, height) {
 try {
   await Promise.all(
     [
+      [360, 800],
       [390, 844],
       [375, 812],
       [430, 932],

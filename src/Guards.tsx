@@ -52,6 +52,9 @@ function GuardSprite({ id, name }: { id: string; name: string }) {
 }
 
 function GuardsScene({ s, active }: { s: State; active: string | null }) {
+  // Reserve the middle of the carpet for the negotiator.
+  const background = guards.profiles.filter((p) => p.id !== active);
+  const slots = active ? [0, 1, 3, 4] : [0, 1, 2, 3, 4];
   return (
     <Scene name="guards-room">
       {guards.profiles.map(({ id, name }) => {
@@ -62,6 +65,9 @@ function GuardsScene({ s, active }: { s: State; active: string | null }) {
             key={id}
             className={"guard " + id + (ahead ? " ahead" : "")}
             data-guard={id}
+            data-slot={
+              ahead ? 2 : slots[background.findIndex((p) => p.id === id)]
+            }
           >
             <GuardSprite id={id} name={name} />
             {paid && (
@@ -192,7 +198,7 @@ export function Guards(props: GameProps) {
                   send({ type: "approve", id: guard.id, checked: true })
                 }
               >
-                {guards.accepted}
+                {guards.confirmBribe}
               </Button>
             )}
             {complete && <p role="status">{guards.complete}</p>}

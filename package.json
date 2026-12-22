@@ -17,7 +17,6 @@
     "@fontsource/chakra-petch": "^5.3.1",
     "@fontsource/cinzel": "^5",
     "@fontsource/ibm-plex-mono": "^5",
-    "@fontsource/pixelify-sans": "^5",
     "react": "^19",
     "react-dom": "^19"
   },

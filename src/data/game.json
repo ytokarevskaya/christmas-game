@@ -35,7 +35,7 @@
     "fields": [
       [
         "Obžalovaný",
-        "Marek"
+        "Marek Goldschmied"
       ],
       [
         "Trestný čin",
@@ -100,7 +100,7 @@
     "read": "Přečíst dopis",
     "letterTitle": "Dopis od neznámého vězně",
     "letter": {
-      "opening": "Příteli,\n\npokud čteš tento dopis, pravděpodobně tě potkal stejný osud jako mě.\n\nI já jsem kdysi obýval tuto celu. Po mnoha letech se mi však podařilo uniknout.\n\nZjistil jsem kód k zámku dveří. Z bezpečnostních důvodů jsem se rozhodl nezapsat jej přímo do tohoto dopisu. Kdyby se dostal do nesprávných rukou, mohlo by to mít nepříjemné následky.\n\nŘešení však máš přímo před očima. Stačí se pozorně rozhlédnout kolem sebe a spočítat následující:",
+      "opening": "Příteli,\n\npokud čteš tento dopis, pravděpodobně tě potkal stejný osud jako mě.\n\nI já jsem kdysi obýval tuto celu. Po mnoha letech se mi však podařilo uniknout.\n\nZjistil jsem kód k zámku dveří. Z bezpečnostních důvodů jsem se rozhodl nezapsat jej přímo do tohoto dopisu. Kdyby se dostal do nesprávných rukou, mohlo by to mít nepříjemné následky.\n\nŘešení však máš přímo před očima. Na chvíli odtrhni zrak od obrazovky, rozhlédni se po místnosti, ve které právě sedíš, a spočítej následující:",
       "questions": [
         "Kolik svítících čepiček vidíš?",
         "Kolik červených srdíček najdeš na ozdobách?",
@@ -123,7 +123,7 @@
     "intro": "Podařilo se vám uniknout z cely. Svoboda je téměř na dosah.\n\nCestu k hlavní bráně vám však blokuje pět strážných.\n\nJen tak vás nepustí, ale podle dostupných informací již zkonzumovali několik vaječných likérů a jsou poměrně vánočně naladěni.\n\nExistuje tedy vysoká pravděpodobnost, že budou ochotni přijmout úplatek.\n\nVyjednávejte s každým z nich osobně a splňte jeho požadavky. Kapitánku strážných navštivte jako poslední. Jakmile budou všichni spokojeni, sdělí vám přístupový kód k hlavní bráně.\n\nUpozornění: Vedení věznice nenese odpovědnost za případné finanční, materiální ani morální ztráty vzniklé při vyjednávání.",
     "start": "Zahájit vyjednávání",
     "heading": "Podplácení strážných",
-    "hint": "Po splnění každého požadavku si příslušného strážného odškrtněte.",
+    "hint": "Zeptejte se strážného, co požaduje výměnou za váš průchod. Jakmile jeho požadavek splníte, potvrďte předání úplatku.",
     "profiles": [
       {
         "id": "tomas",
@@ -158,6 +158,7 @@
     ],
     "rate": "Míra korupce ve věznici: {percent} %",
     "waiting": "Čeká na úplatek",
+    "confirmBribe": "Potvrdit předání úplatku",
     "accepted": "Úplatek přijat",
     "locked": "Nejprve získejte souhlas všech čtyř podřízených.",
     "helpTitle": "Instrukce pro strážné",
