@@ -1,0 +1,576 @@
+[
+  {
+    "path": "characters/eva-back.png",
+    "width": 166,
+    "height": 388,
+    "group": "eva",
+    "variant": "back"
+  },
+  {
+    "path": "characters/eva-book.png",
+    "width": 356,
+    "height": 790,
+    "group": "eva",
+    "variant": "book"
+  },
+  {
+    "path": "characters/eva-face-happy.png",
+    "width": 176,
+    "height": 224,
+    "group": "eva",
+    "variant": "face-happy"
+  },
+  {
+    "path": "characters/eva-face-smile.png",
+    "width": 168,
+    "height": 224,
+    "group": "eva",
+    "variant": "face-smile"
+  },
+  {
+    "path": "characters/eva-face-thinking.png",
+    "width": 172,
+    "height": 224,
+    "group": "eva",
+    "variant": "face-thinking"
+  },
+  {
+    "path": "characters/eva-front.png",
+    "width": 168,
+    "height": 388,
+    "group": "eva",
+    "variant": "front"
+  },
+  {
+    "path": "characters/eva-left.png",
+    "width": 148,
+    "height": 388,
+    "group": "eva",
+    "variant": "left"
+  },
+  {
+    "path": "characters/eva-portrait.png",
+    "width": 468,
+    "height": 826,
+    "group": "eva",
+    "variant": "portrait"
+  },
+  {
+    "path": "characters/eva-right.png",
+    "width": 148,
+    "height": 388,
+    "group": "eva",
+    "variant": "right"
+  },
+  {
+    "path": "characters/iveta-back.png",
+    "width": 202,
+    "height": 466,
+    "group": "iveta",
+    "variant": "back"
+  },
+  {
+    "path": "characters/iveta-book.png",
+    "width": 260,
+    "height": 432,
+    "group": "iveta",
+    "variant": "book"
+  },
+  {
+    "path": "characters/iveta-front.png",
+    "width": 212,
+    "height": 466,
+    "group": "iveta",
+    "variant": "front"
+  },
+  {
+    "path": "characters/iveta-happy.png",
+    "width": 262,
+    "height": 432,
+    "group": "iveta",
+    "variant": "happy"
+  },
+  {
+    "path": "characters/iveta-left.png",
+    "width": 192,
+    "height": 466,
+    "group": "iveta",
+    "variant": "left"
+  },
+  {
+    "path": "characters/iveta-portrait.png",
+    "width": 1199,
+    "height": 1312,
+    "group": "iveta",
+    "variant": "portrait"
+  },
+  {
+    "path": "characters/iveta-right.png",
+    "width": 180,
+    "height": 466,
+    "group": "iveta",
+    "variant": "right"
+  },
+  {
+    "path": "characters/iveta-thinking.png",
+    "width": 210,
+    "height": 432,
+    "group": "iveta",
+    "variant": "thinking"
+  },
+  {
+    "path": "characters/jakub-back.png",
+    "width": 160,
+    "height": 442,
+    "group": "jakub",
+    "variant": "back"
+  },
+  {
+    "path": "characters/jakub-crate.png",
+    "width": 270,
+    "height": 442,
+    "group": "jakub",
+    "variant": "crate"
+  },
+  {
+    "path": "characters/jakub-face-happy.png",
+    "width": 216,
+    "height": 260,
+    "group": "jakub",
+    "variant": "face-happy"
+  },
+  {
+    "path": "characters/jakub-face-neutral.png",
+    "width": 220,
+    "height": 260,
+    "group": "jakub",
+    "variant": "face-neutral"
+  },
+  {
+    "path": "characters/jakub-face-smile.png",
+    "width": 214,
+    "height": 260,
+    "group": "jakub",
+    "variant": "face-smile"
+  },
+  {
+    "path": "characters/jakub-face-thinking.png",
+    "width": 212,
+    "height": 260,
+    "group": "jakub",
+    "variant": "face-thinking"
+  },
+  {
+    "path": "characters/jakub-front.png",
+    "width": 172,
+    "height": 442,
+    "group": "jakub",
+    "variant": "front"
+  },
+  {
+    "path": "characters/jakub-left.png",
+    "width": 132,
+    "height": 442,
+    "group": "jakub",
+    "variant": "left"
+  },
+  {
+    "path": "characters/jakub-portrait.png",
+    "width": 534,
+    "height": 798,
+    "group": "jakub",
+    "variant": "portrait"
+  },
+  {
+    "path": "characters/jakub-right.png",
+    "width": 138,
+    "height": 442,
+    "group": "jakub",
+    "variant": "right"
+  },
+  {
+    "path": "characters/julca-arms.png",
+    "width": 128,
+    "height": 362,
+    "group": "julca",
+    "variant": "arms"
+  },
+  {
+    "path": "characters/julca-back.png",
+    "width": 142,
+    "height": 362,
+    "group": "julca",
+    "variant": "back"
+  },
+  {
+    "path": "characters/julca-face-happy.png",
+    "width": 190,
+    "height": 256,
+    "group": "julca",
+    "variant": "face-happy"
+  },
+  {
+    "path": "characters/julca-face-neutral.png",
+    "width": 192,
+    "height": 256,
+    "group": "julca",
+    "variant": "face-neutral"
+  },
+  {
+    "path": "characters/julca-face-proud.png",
+    "width": 198,
+    "height": 256,
+    "group": "julca",
+    "variant": "face-proud"
+  },
+  {
+    "path": "characters/julca-face-smile.png",
+    "width": 194,
+    "height": 256,
+    "group": "julca",
+    "variant": "face-smile"
+  },
+  {
+    "path": "characters/julca-face-thinking.png",
+    "width": 192,
+    "height": 256,
+    "group": "julca",
+    "variant": "face-thinking"
+  },
+  {
+    "path": "characters/julca-front.png",
+    "width": 152,
+    "height": 362,
+    "group": "julca",
+    "variant": "front"
+  },
+  {
+    "path": "characters/julca-keys.png",
+    "width": 128,
+    "height": 362,
+    "group": "julca",
+    "variant": "keys"
+  },
+  {
+    "path": "characters/julca-left.png",
+    "width": 124,
+    "height": 362,
+    "group": "julca",
+    "variant": "left"
+  },
+  {
+    "path": "characters/julca-letter.png",
+    "width": 156,
+    "height": 362,
+    "group": "julca",
+    "variant": "letter"
+  },
+  {
+    "path": "characters/julca-portrait.png",
+    "width": 522,
+    "height": 958,
+    "group": "julca",
+    "variant": "portrait"
+  },
+  {
+    "path": "characters/julca-right.png",
+    "width": 124,
+    "height": 362,
+    "group": "julca",
+    "variant": "right"
+  },
+  {
+    "path": "characters/marek-back.png",
+    "width": 136,
+    "height": 320,
+    "group": "marek",
+    "variant": "back"
+  },
+  {
+    "path": "characters/marek-face-happy.png",
+    "width": 202,
+    "height": 262,
+    "group": "marek",
+    "variant": "face-happy"
+  },
+  {
+    "path": "characters/marek-face-neutral.png",
+    "width": 216,
+    "height": 262,
+    "group": "marek",
+    "variant": "face-neutral"
+  },
+  {
+    "path": "characters/marek-face-surprised.png",
+    "width": 208,
+    "height": 262,
+    "group": "marek",
+    "variant": "face-surprised"
+  },
+  {
+    "path": "characters/marek-face-thinking.png",
+    "width": 208,
+    "height": 262,
+    "group": "marek",
+    "variant": "face-thinking"
+  },
+  {
+    "path": "characters/marek-face-victory.png",
+    "width": 224,
+    "height": 262,
+    "group": "marek",
+    "variant": "face-victory"
+  },
+  {
+    "path": "characters/marek-front.png",
+    "width": 146,
+    "height": 320,
+    "group": "marek",
+    "variant": "front"
+  },
+  {
+    "path": "characters/marek-left.png",
+    "width": 98,
+    "height": 320,
+    "group": "marek",
+    "variant": "left"
+  },
+  {
+    "path": "characters/marek-letter.png",
+    "width": 150,
+    "height": 320,
+    "group": "marek",
+    "variant": "letter"
+  },
+  {
+    "path": "characters/marek-portrait.png",
+    "width": 422,
+    "height": 678,
+    "group": "marek",
+    "variant": "portrait"
+  },
+  {
+    "path": "characters/marek-right.png",
+    "width": 112,
+    "height": 320,
+    "group": "marek",
+    "variant": "right"
+  },
+  {
+    "path": "characters/marek-search.png",
+    "width": 206,
+    "height": 320,
+    "group": "marek",
+    "variant": "search"
+  },
+  {
+    "path": "characters/marek-victory.png",
+    "width": 200,
+    "height": 320,
+    "group": "marek",
+    "variant": "victory"
+  },
+  {
+    "path": "characters/tomas-cookies.png",
+    "width": 768,
+    "height": 1024,
+    "group": "tomas",
+    "variant": "cookies"
+  },
+  {
+    "path": "characters/tomas-front.png",
+    "width": 116,
+    "height": 195,
+    "group": "tomas",
+    "variant": "front"
+  },
+  {
+    "path": "characters/tomas-portrait.png",
+    "width": 1086,
+    "height": 1448,
+    "group": "tomas",
+    "variant": "portrait"
+  },
+  {
+    "path": "ui/banner-blue.png",
+    "width": 80,
+    "height": 142,
+    "group": "ui",
+    "variant": "banner-blue"
+  },
+  {
+    "path": "ui/banner-green.png",
+    "width": 85,
+    "height": 159,
+    "group": "ui",
+    "variant": "banner-green"
+  },
+  {
+    "path": "ui/banner-red.png",
+    "width": 81,
+    "height": 157,
+    "group": "ui",
+    "variant": "banner-red"
+  },
+  {
+    "path": "ui/book.png",
+    "width": 121,
+    "height": 102,
+    "group": "ui",
+    "variant": "book"
+  },
+  {
+    "path": "ui/coin.png",
+    "width": 72,
+    "height": 71,
+    "group": "ui",
+    "variant": "coin"
+  },
+  {
+    "path": "ui/corner-left.png",
+    "width": 48,
+    "height": 53,
+    "group": "ui",
+    "variant": "corner-left"
+  },
+  {
+    "path": "ui/corner-right.png",
+    "width": 48,
+    "height": 54,
+    "group": "ui",
+    "variant": "corner-right"
+  },
+  {
+    "path": "ui/divider.png",
+    "width": 179,
+    "height": 54,
+    "group": "ui",
+    "variant": "divider"
+  },
+  {
+    "path": "ui/flourish.png",
+    "width": 153,
+    "height": 42,
+    "group": "ui",
+    "variant": "flourish"
+  },
+  {
+    "path": "ui/ink.png",
+    "width": 116,
+    "height": 129,
+    "group": "ui",
+    "variant": "ink"
+  },
+  {
+    "path": "ui/keys.png",
+    "width": 96,
+    "height": 114,
+    "group": "ui",
+    "variant": "keys"
+  },
+  {
+    "path": "ui/lantern.png",
+    "width": 63,
+    "height": 94,
+    "group": "ui",
+    "variant": "lantern"
+  },
+  {
+    "path": "ui/ledger.png",
+    "width": 71,
+    "height": 86,
+    "group": "ui",
+    "variant": "ledger"
+  },
+  {
+    "path": "ui/letter.png",
+    "width": 122,
+    "height": 142,
+    "group": "ui",
+    "variant": "letter"
+  },
+  {
+    "path": "ui/lock-closed.svg",
+    "width": 160,
+    "height": 160,
+    "group": "ui",
+    "variant": "lock-closed"
+  },
+  {
+    "path": "ui/lock-open.svg",
+    "width": 160,
+    "height": 160,
+    "group": "ui",
+    "variant": "lock-open"
+  },
+  {
+    "path": "ui/medal.png",
+    "width": 66,
+    "height": 68,
+    "group": "ui",
+    "variant": "medal"
+  },
+  {
+    "path": "ui/parchment.png",
+    "width": 1024,
+    "height": 1536,
+    "group": "ui",
+    "variant": "parchment"
+  },
+  {
+    "path": "ui/scroll.png",
+    "width": 132,
+    "height": 114,
+    "group": "ui",
+    "variant": "scroll"
+  },
+  {
+    "path": "ui/stamp-approved.svg",
+    "width": 312,
+    "height": 88,
+    "group": "ui",
+    "variant": "stamp-approved"
+  },
+  {
+    "path": "ui/stamp-bribed.svg",
+    "width": 442,
+    "height": 88,
+    "group": "ui",
+    "variant": "stamp-bribed"
+  },
+  {
+    "path": "ui/stamp-guilty.svg",
+    "width": 208,
+    "height": 88,
+    "group": "ui",
+    "variant": "stamp-guilty"
+  },
+  {
+    "path": "ui/stamp-rejected.svg",
+    "width": 312,
+    "height": 88,
+    "group": "ui",
+    "variant": "stamp-rejected"
+  },
+  {
+    "path": "ui/star.png",
+    "width": 96,
+    "height": 49,
+    "group": "ui",
+    "variant": "star"
+  },
+  {
+    "path": "ui/wax-seal.png",
+    "width": 65,
+    "height": 71,
+    "group": "ui",
+    "variant": "wax-seal"
+  },
+  {
+    "path": "branding/title.png",
+    "width": 514,
+    "height": 232,
+    "group": "branding",
+    "variant": "title"
+  }
+]

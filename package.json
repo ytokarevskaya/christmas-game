@@ -1,0 +1,33 @@
+{
+  "name": "vanocni-utek",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.ts",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "@fontsource/caveat": "^5",
+    "@fontsource/chakra-petch": "^5.3.1",
+    "@fontsource/cinzel": "^5",
+    "@fontsource/ibm-plex-mono": "^5",
+    "@fontsource/pixelify-sans": "^5",
+    "react": "^19",
+    "react-dom": "^19"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "playwright": "^1.55",
+    "prettier": "^3",
+    "typescript": "^6",
+    "vite": "^8"
+  }
+}

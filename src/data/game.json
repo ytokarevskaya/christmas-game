@@ -1,0 +1,318 @@
+{
+  "ui": {
+    "title": "Operace: Vánoční útěk",
+    "caseNo": "Trestní řízení č. 24/12/2026",
+    "tribunal": "Nejvyšší vánoční tribunál",
+    "player": "Marek",
+    "nickname": "Mára",
+    "inmate": "Vězeň č. 2412",
+    "chapter": "Kapitola {roman} / V",
+    "chapters": [
+      "Rozsudek",
+      "Tajemství vězeňské cely",
+      "Pět vánočních strážných",
+      "Vánoční bezpečnostní prověrka",
+      "Svoboda? Téměř."
+    ],
+    "next": "Pokračovat",
+    "close": "Zavřít",
+    "back": "Zpět",
+    "menu": "Nabídka",
+    "resume": "Pokračovat ve hře",
+    "reset": "Začít znovu",
+    "confirm": "Opravdu začít znovu? Přijdete o celý dosavadní postup.",
+    "yes": "Ano, začít znovu",
+    "cancel": "Zrušit",
+    "clear": "Smazat vše",
+    "erase": "Smazat poslední číslici",
+    "pin": "Čtyřmístný kód",
+    "storageError": "V tomto prohlížeči nejde uložit postup. Hrajte dál v otevřené záložce.",
+    "imageError": "Obrázek se nepodařilo načíst.",
+    "retry": "Zkusit znovu"
+  },
+  "court": {
+    "heading": "Obvinění",
+    "fields": [
+      [
+        "Obžalovaný",
+        "Marek"
+      ],
+      [
+        "Trestný čin",
+        "Krádež a neoprávněná konzumace vánočních dobrot, především cukroví."
+      ],
+      [
+        "Přitěžující okolnosti",
+        "Spáchání činu v předvánočním období, podezření z opakovaného páchání trestné činnosti."
+      ],
+      [
+        "Polehčující okolnosti",
+        "Žádné nebyly shledány."
+      ]
+    ],
+    "decision": "Po důkladném vyšetřování, které trvalo přibližně sedm minut, vás soud shledal vinným ve všech bodech obžaloby.",
+    "sentence": "Rozsudek: Doživotní odnětí svobody s okamžitou platností.",
+    "signature": "Přejeme vám příjemné prožití vánočních svátků.\n\nS úctou,\nNejvyšší vánoční tribunál",
+    "cta": "Vyjádřit se k rozsudku",
+    "question": "Chcete se proti rozsudku odvolat?",
+    "appeals": [
+      {
+        "answer": "Jsem nevinný!",
+        "title": "Odvolání zamítnuto.",
+        "response": "To tvrdí všichni."
+      },
+      {
+        "answer": "Nemáte žádné důkazy.",
+        "title": "Námitka zamítnuta.",
+        "response": "Důkazy byly snědeny. To však na věci nic nemění."
+      },
+      {
+        "answer": "Bylo to jen pár kousků.",
+        "title": "Přiznání zaznamenáno.",
+        "response": "Každý kousek představuje samostatný trestný čin."
+      },
+      {
+        "answer": "Přijímám svůj osud.",
+        "title": "Rozsudek potvrzen.",
+        "response": "Soud oceňuje vaši spolupráci."
+      }
+    ],
+    "transferTitle": "Převoz do věznice",
+    "transfer": "Rozsudek nabyl právní moci.\n\nBudete neprodleně převezen do věznice s nejvyšším stupněm ostrahy.\n\nVedení věznice upozorňuje, že návštěvy, vánoční balíčky a předčasné propuštění nejsou povoleny.\n\nVánoční cukroví je přísně zakázáno.",
+    "enter": "Nastoupit k výkonu trestu"
+  },
+  "cell": {
+    "title": "Cela č. 24",
+    "intro": "Vítejte ve svém novém domově.\n\nK dispozici máte postel, základní vybavení a dostatek času na přemýšlení o svých životních rozhodnutích.\n\nZ chodby se ozývají vánoční koledy a podezřele veselý smích strážných.\n\nMožná by stálo za to celu důkladně prozkoumat.",
+    "start": "Prozkoumat celu",
+    "hint": "Klepněte na předmět, který chcete prozkoumat.",
+    "count": "Prozkoumáno {count}/6",
+    "list": "Seznam předmětů",
+    "objects": {
+      "bed": "Matrace pamatuje minimálně tři generace vězňů. Pod polštářem nacházíte pouze drobek neznámého stáří.",
+      "table": "Na stole leží vánoční přání od vedení věznice. Přejí vám mnoho šťastných let strávených v jejich zařízení.",
+      "bowl": "Obsah misky se nepodařilo spolehlivě identifikovat. V zájmu vlastního přežití se rozhodnete jej neochutnávat.",
+      "window": "Za oknem je tma. V dálce vidíte vánoční světýlka. Mříže jsou bohužel v překvapivě dobrém technickém stavu.",
+      "door": "Dveře jsou zabezpečeny čtyřmístným číselným zámkem. Pokus o jejich otevření silou by pravděpodobně vedl pouze ke zranění ramene.",
+      "book": "Příručka pro začínající vězně aneb Jak se smířit s doživotím. Mezi stranami 24 a 25 nacházíte ukrytý ručně psaný dopis."
+    },
+    "found": "Nalezen tajemný dopis!",
+    "read": "Přečíst dopis",
+    "letterTitle": "Dopis od neznámého vězně",
+    "letter": {
+      "opening": "Příteli,\n\npokud čteš tento dopis, pravděpodobně tě potkal stejný osud jako mě.\n\nI já jsem kdysi obýval tuto celu. Po mnoha letech se mi však podařilo uniknout.\n\nZjistil jsem kód k zámku dveří. Z bezpečnostních důvodů jsem se rozhodl nezapsat jej přímo do tohoto dopisu. Kdyby se dostal do nesprávných rukou, mohlo by to mít nepříjemné následky.\n\nŘešení však máš přímo před očima. Stačí se pozorně rozhlédnout kolem sebe a spočítat následující:",
+      "questions": [
+        "Kolik svítících čepiček vidíš?",
+        "Kolik červených srdíček najdeš na ozdobách?",
+        "Kolik žlutých ptáků se nachází ve tvém okolí?"
+      ],
+      "closing": "Získaná čísla zapiš za sebe přesně v tomto pořadí. Dohromady tvoří čtyřmístný kód k zámku tvé cely.\n\nDnes je Štědrý večer. Strážní slaví a jejich pozornost je značně oslabená. Lepší příležitost k útěku mít nebudeš.\n\nHodně štěstí, příteli.\n\nE. D."
+    },
+    "goToLock": "Přejít k zámku",
+    "lock": "Bezpečnostní zámek cely",
+    "lockHint": "Zadejte čtyřmístný kód získaný podle instrukcí v dopise neznámého vězně.",
+    "reread": "Znovu přečíst dopis",
+    "submit": "Odemknout celu",
+    "code": "2071",
+    "bad": "Nesprávný kód. Naštěstí jsou strážní příliš zaměstnáni oslavami, než aby si toho všimli. Zkuste to znovu.",
+    "ok": "Kód přijat. Dveře cely byly odemčeny. Zdá se, že váš neznámý předchůdce věděl, co dělá.",
+    "leave": "Opustit celu"
+  },
+  "guards": {
+    "title": "Nečekaná překážka",
+    "intro": "Podařilo se vám uniknout z cely. Svoboda je téměř na dosah.\n\nCestu k hlavní bráně vám však blokuje pět strážných.\n\nJen tak vás nepustí, ale podle dostupných informací již zkonzumovali několik vaječných likérů a jsou poměrně vánočně naladěni.\n\nExistuje tedy vysoká pravděpodobnost, že budou ochotni přijmout úplatek.\n\nVyjednávejte s každým z nich osobně a splňte jeho požadavky. Kapitánku strážných navštivte jako poslední. Jakmile budou všichni spokojeni, sdělí vám přístupový kód k hlavní bráně.\n\nUpozornění: Vedení věznice nenese odpovědnost za případné finanční, materiální ani morální ztráty vzniklé při vyjednávání.",
+    "start": "Zahájit vyjednávání",
+    "heading": "Podplácení strážných",
+    "hint": "Po splnění každého požadavku si příslušného strážného odškrtněte.",
+    "profiles": [
+      {
+        "id": "tomas",
+        "name": "Tomáš",
+        "rank": "Vrchní strážný",
+        "description": "Specialista na dohled nad zásobami vánočního občerstvení."
+      },
+      {
+        "id": "iveta",
+        "name": "Iveta",
+        "rank": "Strážná",
+        "description": "Pověřena kontrolou dodržování vánočních tradic."
+      },
+      {
+        "id": "jakub",
+        "name": "Jakub",
+        "rank": "Strážný",
+        "description": "Specialista na nestandardní vyjednávací postupy."
+      },
+      {
+        "id": "eva",
+        "name": "Eva",
+        "rank": "Strážná",
+        "description": "Odpovědná za vzdělávání vězňů a kontrolu jejich domácích úkolů."
+      },
+      {
+        "id": "julca",
+        "name": "Julča",
+        "rank": "Kapitánka strážných",
+        "description": "Finální boss. Držitelka přístupového kódu."
+      }
+    ],
+    "rate": "Míra korupce ve věznici: {percent} %",
+    "waiting": "Čeká na úplatek",
+    "accepted": "Úplatek přijat",
+    "locked": "Nejprve získejte souhlas všech čtyř podřízených.",
+    "helpTitle": "Instrukce pro strážné",
+    "help": "Vážený strážný,\n\nv rámci mimořádného vánočního programu máte jedinečnou možnost stanovit si vlastní podmínky pro propuštění vězně.\n\nVymyslete přiměřený úplatek, drobnou službu nebo krátký úkol. Po jeho splnění udělte vězni souhlas s průchodem.\n\nFantazii se meze nekladou. Trestnímu zákoníku ano.",
+    "pending": "Pro pokračování je nutné podplatit všechny strážné.",
+    "complete": "Gratulujeme!\n\nVšichni strážní byli úspěšně podplaceni. Míra korupce ve věznici dosáhla historického maxima.\n\nPožádejte kapitánku o přístupový kód.",
+    "pin": "Přístupový kód kapitánky",
+    "submit": "Ověřit kód",
+    "code": "5579",
+    "bad": "Neplatný kód. Ověřte si, zda vás kapitánka nepodvedla.",
+    "ok": "Přístup povolen. Vedení věznice děkuje za váš příspěvek k rozvoji místní ekonomiky.",
+    "leave": "Pokračovat k hlavní bráně"
+  },
+  "quiz": {
+    "intro": "Nacházíte se u hlavní brány věznice.\n\nVzhledem k probíhajícím vánočním svátkům a omezenému počtu střízlivých zaměstnanců byl standardní bezpečnostní protokol dočasně nahrazen testem vánočních znalostí.\n\nPro opuštění areálu věznice je nutné prokázat základní vánoční gramotnost.\n\nTest obsahuje pět otázek. Pro úspěšné absolvování je nutné správně odpovědět na všechny.\n\nUpozornění: Neznalost vánočních tradic není polehčující okolností.",
+    "start": "Zahájit bezpečnostní prověrku",
+    "count": "Otázka {n} z 5",
+    "questions": [
+      {
+        "question": "Co podle české vánoční tradice uvidí ten, kdo se celý Štědrý den postí?",
+        "answers": [
+          "Zlatého kapra",
+          "Zlaté prasátko",
+          "Obsah ledničky ve svých snech",
+          "Světlo na konci tunelu"
+        ],
+        "correctIndex": 1,
+        "ok": "Správně. Vaše znalost vánočních zvířat byla potvrzena.",
+        "bad": "Nesprávně. Doporučujeme další studium vánoční zoologie."
+      },
+      {
+        "question": "Co se tradičně dává pod talíř při štědrovečerní večeři, aby se člověka držely peníze?",
+        "answers": [
+          "Účtenka za vánoční nákup",
+          "Bobkový list",
+          "Kapří šupina",
+          "Platební karta"
+        ],
+        "correctIndex": 2,
+        "ok": "Správně. Vaše znalost tradičních finančních nástrojů je uspokojivá.",
+        "bad": "Nesprávně. Vaše finanční prosperita je v ohrožení."
+      },
+      {
+        "question": "Hlavu kterého zvířete dostane Ivan v pohádce Mrazík?",
+        "answers": [
+          "Vlka",
+          "Medvěda",
+          "Osla",
+          "Soba"
+        ],
+        "correctIndex": 1,
+        "ok": "Správně. Vaše znalost následků nadměrné samolibosti byla potvrzena.",
+        "bad": "Nesprávně. Nařizujeme opětovné zhlédnutí pohádky Mrazík."
+      },
+      {
+        "question": "Co podle vánoční tradice znamená hvězdička uvnitř rozkrojeného jablka?",
+        "answers": [
+          "Příchod mimozemšťanů",
+          "Mimořádně kvalitní jablko",
+          "Nutnost upéct štrúdl",
+          "Zdraví a štěstí"
+        ],
+        "correctIndex": 3,
+        "ok": "Správně. Vedení věznice vám přeje totéž.",
+        "bad": "Nesprávně. Vánoční věštírna odmítá vaše vysvětlení."
+      },
+      {
+        "question": "Pozorný návštěvník vánoční prohlídky zámku Lišno by měl tuto otázku zvládnout bez zaváhání.\n\nJaká událost inspirovala spisovatele Rudolfa Těsnohlídka k zavedení tradice vánočních stromů republiky?",
+        "answers": [
+          "Nález opuštěného dítěte v lese",
+          "Návštěva vánočních trhů ve Vídni",
+          "Výpadek elektřiny během Štědrého večera",
+          "Prohraná sázka s brněnským starostou"
+        ],
+        "correctIndex": 0,
+        "ok": "Správně. Vaše účast na vzdělávacích exkurzích zjevně nebyla zbytečná.",
+        "bad": "Nesprávně. Případ bude předán strážné Evě k zajištění dodatečného vzdělávání."
+      }
+    ],
+    "retry": "Zkuste odpovědět znovu.",
+    "next": "Další otázka",
+    "finish": "Dokončit prověrku",
+    "title": "Prověrka úspěšně dokončena",
+    "result": "Správné odpovědi: 5/5",
+    "errors": "Chybné pokusy: {count}",
+    "outro": "Vánoční bezpečnostní prověrka byla úspěšně dokončena.\n\nVaše znalost vánočních tradic splňuje minimální požadavky pro pobyt na svobodě.\n\nHlavní brána byla odemčena.\n\nVedení věznice vám přeje příjemný zbytek svátků a doufá, že se již nesetkáte.",
+    "leave": "Opustit věznici"
+  },
+  "final": {
+    "title": "Jste na svobodě!",
+    "intro": "Útěk byl úspěšně dokončen.",
+    "stats": [
+      [
+        "Doba strávená ve vězení",
+        "{time}"
+      ],
+      [
+        "Odhalené indicie",
+        "3/3"
+      ],
+      [
+        "Podplacení strážní",
+        "5/5"
+      ],
+      [
+        "Vánoční gramotnost",
+        "100 %"
+      ],
+      [
+        "Míra korupce ve věznici",
+        "100 %"
+      ]
+    ],
+    "congrats": "Gratulujeme k úspěšnému útěku!",
+    "notice": "Máte nové oznámení od Nejvyššího vánočního tribunálu.",
+    "open": "Otevřít oznámení",
+    "rulingTitle": "Mimořádné rozhodnutí o změně trestu",
+    "ruling": "Vážený pane,\n\nsoud byl informován o vašem úspěšném útěku z věznice.\n\nPřestože útěk z výkonu trestu, podplácení veřejných činitelů a obcházení bezpečnostních opatření představují další závažná provinění, soud se rozhodl přihlédnout k vašemu mimořádnému odhodlání, vynalézavosti a probíhajícím vánočním svátkům.\n\nNa základě výše uvedených skutečností bylo rozhodnuto následovně:\n\nDoživotní odnětí svobody se tímto ruší.\n\nMísto něj se ukládá:",
+    "penalty": "Povinná kulturní převýchova",
+    "postscript": "Podrobné podmínky výkonu nového trestu naleznete v následujícím dokumentu.",
+    "reveal": "Seznámit se s podmínkami nového trestu",
+    "conditions": "Podmínky výkonu trestu",
+    "fields": [
+      [
+        "Odsouzený",
+        "Marek"
+      ],
+      [
+        "Forma převýchovy",
+        "Návštěva muzikálu"
+      ],
+      [
+        "Počet účastníků",
+        "2 osoby"
+      ],
+      [
+        "Povinný doprovod",
+        "Julča"
+      ],
+      [
+        "Náklady na výkon trestu",
+        "Již uhrazeny"
+      ]
+    ],
+    "program": "Předepsaný kulturní program",
+    "show": "Monte Cristo",
+    "tagline": "Příběh muže, kterému se rovněž podařilo uprchnout z vězení.",
+    "dateLabel": "Termín výkonu trestu",
+    "venueLabel": "Místo výkonu trestu",
+    "fallback": "Dle vstupenek",
+    "download": "Stáhnout dokumenty k výkonu trestu",
+    "format": "2 vstupenky · PDF",
+    "missing": "Dokumenty vám osobně předá kapitánka.",
+    "noAppeal": "Proti tomuto rozhodnutí se nelze odvolat.",
+    "greeting": "Veselé Vánoce! ❤️",
+    "sign": "Tvoje Julča"
+  }
+}

@@ -1,0 +1,29 @@
+# Dependencies and build output
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Local test results and logs
+coverage/
+playwright-report/
+test-results/
+screenshots/
+*.log
+
+# Local settings and credentials
+.DS_Store
+.idea/
+.vscode/
+.env*
+!.env.example
+*.pem
+*.key
+
+# Private game preparation, source archives and tickets
+/CODEX.md
+/Vanocni-utek-zadani.md
+/karticka.html
+qr.png
+*.zip
+*.pdf
